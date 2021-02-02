@@ -7,4 +7,4 @@ UNDER CONSTRUCTION, but gerber files are available
 
 ![SLS](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.0_alt_top.jpg)
 
-[Схема общая](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.0_sch.png)
+[Схема общая](https://raw.githubusercontent.com/egony/MODKAM-XIAOMI-GATEWAY/main/images/MiGate_Egony_rev1.0_sch.png)
