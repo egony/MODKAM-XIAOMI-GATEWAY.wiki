@@ -12,9 +12,10 @@ UNDER CONSTRUCTION, but gerber files are available
 
 Про модули Ebyte можно почитать на странице [координатора v4](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki) для этих модулей.
 
-Обратите внимание на соединение антенного контакта модуля с платой - нужно точно совместить контакт с отверстием в плате и пропаять. Дорожки антенны на модуле следует перерезать.
-
 ![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.2_E72_top.jpg)
+![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.2_E72_bottom.jpg)
+
+Обратите внимание на соединение антенного контакта модуля с платой - нужно точно совместить контакт с отверстием в плате и пропаять. Дорожки антенны на модуле следует перерезать.
 
 [Герберы](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/raw/main/files/MiGate_Egony_rev1.2_e72_gerber.zip) этой платы.
 
