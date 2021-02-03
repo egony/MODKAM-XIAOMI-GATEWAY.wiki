@@ -12,8 +12,8 @@
 
 Про модули Ebyte можно почитать на странице [координатора v4](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki) для этих модулей.
 
-![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.2_E72_top.jpg)
-![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.2_E72_bottom.jpg)
+![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.2_E72_top_.jpg)
+![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.2_E72_bottom_.jpg)
 
 Обратите внимание на соединение антенного контакта модуля с платой - нужно точно совместить контакт с отверстием в плате и пропаять. Дорожки антенны на модуле следует перерезать.
 
@@ -23,7 +23,7 @@
 
 Про модули RF-STAR можно почитать на странице [координатора v4](https://github.com/egony/cc2652p_cc1352p_RF-STAR/wiki) для этих модулей.
 
-![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.0_RF-STAR_top.jpg)
+![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.0_RF-STAR_top_.jpg)
 
 [Герберы](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/raw/main/files/MiGate_Egony_rev1.0_RF-STAR_gerber.zip) этой платы.
 
@@ -33,5 +33,5 @@
 
 Функционально не отличается от оригинальной платы, но используются альтернативные модули cc2538+cc2592 [типа этих](https://aliexpress.ru/item/4000848221784.html).
 
-![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.0_alt_top.jpg)
+![](https://github.com/egony/MODKAM-XIAOMI-GATEWAY/blob/main/images/MiGate_Egony_rev1.0_alt_top_.jpg)
 
